@@ -1,11 +1,10 @@
 # Hey, I'm Adam 👋
 
-Data Scientist and ML / AI Engineer based in Paris, fresh out of Télécom SudParis
-(Institut Polytechnique de Paris). 
+Freelancer Data Scientist. I'm an based in Paris, specialized in Time Series Forecasting and AI Workflows, fresh out of Institut Polytechnique de Paris.
 
-I build applied AI & ML pipelines end to end: the model, the toolingaround it, and the plumbing that keeps it running on hardware people actually own.
+I build production pipelines end to end: the model, the processing and tooling around it, and the plumbing that keeps it running and observable on hardware people or companies actually use.
 
-Freelance in my spare time.
+Currently employed at Engie, i build and protect anything related to time series, internally and for clients.
 
 I am a calm and measured professional roughly 90% of the time. The other 10% I am Bender 🤖 (real ones shall get it)
 
@@ -50,8 +49,7 @@ I started contributing this year. List is growing:
 
 ## Offline
 
-Music, backpacking with deliberately few plans, and optimizing my own dev setup well
-past the point of reasonable returns. No Slurm, but the coffee count is comparable. 🤖
+Music, backpacking with deliberately few plans, and optimizing my own dev setup well past the point of reasonable returns. No Slurm, but the coffee count is comparable. 🤖
 
 ---
 
