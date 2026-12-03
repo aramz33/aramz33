@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [aramz33/llmfit](https://github.com/aramz33/llmfit) — "test(cli): pin the --codes smoke test to a hardware profile" (1d ago)
+latest brick: [aramz33/llmfit](https://github.com/aramz33/llmfit) — "test(cli): pin the --codes smoke test to a hardware profile" (2d ago)
 <!-- LATEST:END -->
 
 ## What i build
@@ -42,7 +42,7 @@ I started contributing this year. List is growing:
 - [AlexsJones/llmfit#1303](https://github.com/AlexsJones/llmfit/pull/1303) — merged · perf(tui): apply queued wheel events before redrawing
 - [AlexsJones/llmfit#1301](https://github.com/AlexsJones/llmfit/pull/1301) — merged · docs(skills): match fit_level and run_mode to the CLI output
 - [AlexsJones/llmfit#1300](https://github.com/AlexsJones/llmfit/pull/1300) — merged · fix(tui): explain the GGUF provider marker and its MLX quant
-- [AlexsJones/llmfit#1299](https://github.com/AlexsJones/llmfit/pull/1299) — open · feat(cli): add --codes and deprecate display strings in fit JSON
+- [AlexsJones/llmfit#1299](https://github.com/AlexsJones/llmfit/pull/1299) — merged · feat(cli): add --codes and deprecate display strings in fit JSON
 - [AlexsJones/llmfit#814](https://github.com/AlexsJones/llmfit/pull/814) — merged · feat(tui): mark list rows matched through a GGUF source
 - [AlexsJones/llmfit#761](https://github.com/AlexsJones/llmfit/pull/761) — merged · feat(api): unify fit envelope serializers, exposing parity fields on REST/MCP
 - [AlexsJones/llmfit#758](https://github.com/AlexsJones/llmfit/pull/758) — merged · feat(api): expose usable_context and effective_context_length in the models envelope
