@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [aramz33/llmfit](https://github.com/aramz33/llmfit) — "test(cli): pin the --codes smoke test to a hardware profile" (2d ago)
+latest brick: [aramz33/llmfit](https://github.com/aramz33/llmfit) — "test(cli): map the concurrency variant names instead of assuming a GPU" (1d ago)
 <!-- LATEST:END -->
 
 ## What i build
@@ -39,6 +39,8 @@ Bender is 40% zinc. I'm 40% python, 40% yaml, and 20% spite. 🤖
 I started contributing this year. List is growing:
 
 <!-- OSS:START -->
+- [OpenSTEF/openstef#1221](https://github.com/OpenSTEF/openstef/pull/1221) — open · feat(beam): add Brier score for quantile-independent peak detection
+- [AlexsJones/llmfit#1317](https://github.com/AlexsJones/llmfit/pull/1317) — merged · feat(cli): add --codes to concurrency JSON and deprecate variant names
 - [AlexsJones/llmfit#1303](https://github.com/AlexsJones/llmfit/pull/1303) — merged · perf(tui): apply queued wheel events before redrawing
 - [AlexsJones/llmfit#1301](https://github.com/AlexsJones/llmfit/pull/1301) — merged · docs(skills): match fit_level and run_mode to the CLI output
 - [AlexsJones/llmfit#1300](https://github.com/AlexsJones/llmfit/pull/1300) — merged · fix(tui): explain the GGUF provider marker and its MLX quant
