@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [aramz33/llmfit](https://github.com/aramz33/llmfit) — "test(cli): map the concurrency variant names instead of assuming a GPU" (1d ago)
+latest brick: [Tsaousis/aheadOfTime](https://github.com/Tsaousis/aheadOfTime) — "README: state two more misses (no expert review, Timestral runs outside SQL)" (today)
 <!-- LATEST:END -->
 
 ## What i build
@@ -39,6 +39,7 @@ Bender is 40% zinc. I'm 40% python, 40% yaml, and 20% spite. 🤖
 I started contributing this year. List is growing:
 
 <!-- OSS:START -->
+- [Tsaousis/aheadOfTime#6](https://github.com/Tsaousis/aheadOfTime/pull/6) — merged · Add the GPU dataset SQL, the dataset brief and premium v2 notes
 - [OpenSTEF/openstef#1221](https://github.com/OpenSTEF/openstef/pull/1221) — open · feat(beam): add Brier score for quantile-independent peak detection
 - [AlexsJones/llmfit#1317](https://github.com/AlexsJones/llmfit/pull/1317) — merged · feat(cli): add --codes to concurrency JSON and deprecate variant names
 - [AlexsJones/llmfit#1303](https://github.com/AlexsJones/llmfit/pull/1303) — merged · perf(tui): apply queued wheel events before redrawing
@@ -48,7 +49,6 @@ I started contributing this year. List is growing:
 - [AlexsJones/llmfit#814](https://github.com/AlexsJones/llmfit/pull/814) — merged · feat(tui): mark list rows matched through a GGUF source
 - [AlexsJones/llmfit#761](https://github.com/AlexsJones/llmfit/pull/761) — merged · feat(api): unify fit envelope serializers, exposing parity fields on REST/MCP
 - [AlexsJones/llmfit#758](https://github.com/AlexsJones/llmfit/pull/758) — merged · feat(api): expose usable_context and effective_context_length in the models envelope
-- [AlexsJones/llmfit#754](https://github.com/AlexsJones/llmfit/pull/754) — merged · feat(core): report macOS GPU-available unified memory
 <!-- OSS:END -->
 
 *(this section updates itself daily via a [40-line script](scripts/update_readme.py) and a cron. i automated the bragging.)*
