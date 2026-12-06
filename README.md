@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [Tsaousis/aheadOfTime](https://github.com/Tsaousis/aheadOfTime) — "README: state two more misses (no expert review, Timestral runs outside SQL)" (today)
+latest brick: [Tsaousis/aheadOfTime](https://github.com/Tsaousis/aheadOfTime) — "ClickHouse docs: screenshot of the shortage radar" (1d ago)
 <!-- LATEST:END -->
 
 ## What i build
