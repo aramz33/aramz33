@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [aramz33/openstef](https://github.com/aramz33/openstef) — "fix(beam): export PeakBrierProvider and handle unsorted quantiles" (today)
+latest brick: [aramz33/openstef](https://github.com/aramz33/openstef) — "fix(beam): export PeakBrierProvider and handle unsorted quantiles" (1d ago)
 <!-- LATEST:END -->
 
 ## What i build
