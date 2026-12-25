@@ -20,7 +20,7 @@ I push a setup until it breaks, figure out why, rebuild it better. I learn more 
 When it breaks at 3am on 16 gigs, the professional leaves the room and Bender answers: *we're boned.* Then i fix it. 🤖
 
 <!-- LATEST:START -->
-latest brick: [aramz33/openstef](https://github.com/aramz33/openstef) — "fix(beam): export PeakBrierProvider and handle unsorted quantiles" (2d ago)
+latest brick: [aramz33/pi-prometheus](https://github.com/aramz33/pi-prometheus) — "fix(attribution): tools hidden by codemode were billed for schemas Pi never sends" (1d ago)
 <!-- LATEST:END -->
 
 ## What i build
@@ -39,6 +39,7 @@ Bender is 40% zinc. I'm 40% python, 40% yaml, and 20% spite. 🤖
 I started contributing this year. List is growing:
 
 <!-- OSS:START -->
+- [mistralai/mistral-common#656](https://github.com/mistralai/mistral-common/pull/656) — open · Add the missing space after the system prompt in v3 SentencePiece image chat templates
 - [AlexsJones/llmfit#1485](https://github.com/AlexsJones/llmfit/pull/1485) — merged · fix(serve): plan and storage REST/MCP send machine codes (cpu_offload, not CpuOffload)
 - [AlexsJones/llmfit#1463](https://github.com/AlexsJones/llmfit/pull/1463) — merged · fix(tui): keep unit tests off the user's saved state
 - [Tsaousis/aheadOfTime#6](https://github.com/Tsaousis/aheadOfTime/pull/6) — merged · Add the GPU dataset SQL, the dataset brief and premium v2 notes
@@ -48,7 +49,6 @@ I started contributing this year. List is growing:
 - [AlexsJones/llmfit#1301](https://github.com/AlexsJones/llmfit/pull/1301) — merged · docs(skills): match fit_level and run_mode to the CLI output
 - [AlexsJones/llmfit#1300](https://github.com/AlexsJones/llmfit/pull/1300) — merged · fix(tui): explain the GGUF provider marker and its MLX quant
 - [AlexsJones/llmfit#1299](https://github.com/AlexsJones/llmfit/pull/1299) — merged · feat(cli): add --codes and deprecate display strings in fit JSON
-- [AlexsJones/llmfit#814](https://github.com/AlexsJones/llmfit/pull/814) — merged · feat(tui): mark list rows matched through a GGUF source
 <!-- OSS:END -->
 
 *(this section updates itself daily via a [40-line script](scripts/update_readme.py) and a cron. i automated the bragging.)*
